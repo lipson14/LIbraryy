@@ -1,0 +1,7 @@
+1001|alex99|alex@mail.com|$2b$11$Obpx3ToOIk0Wep2Z5t5HEelI2i59R11F90cqbptaMA2UeFxQa8Ky.|User|True|True||0.00
+1002|admin_giorgi|giorgi@mail.com|$2b$11$ixNtE939wM4Yhxi0oRM4/.lJTpmvMadglv8Hua7IsQa/tuu/JTFQW|Admin|True|True||0.00
+1003|nino_k|nino@mail.com|$2b$11$WeOxmUKMTzfq0QtWCN1Bke/KLpdxlsmNZpPAZUF1evZ1pWZNf9EtK|User|True|False|483920|5.50
+1004|mari|m.liparteliani14@gmail.com|$2b$11$pgosHMETROF2TvEpVU.TkOodOeZwjzkdzoLoMGM8dl98wh5D/YXly|User|True|False|687791|0.00
+1005|lipo|yetolo4515@knyda.com|$2a$11$JJq9lNOW3AK3Qx4TnU5JFeCs5zgzu2n6Qm5k1CEXpuMUNKV1oE2HC|User|True|True||0.00
+1006|lipson|roxegib588@daastore.com|$2a$11$eJ8nG3xY/O4eyo./QaQnjuk04rvNliJX7CDG42EhfBV/9FjWWmbGa|Admin|True|True||0.00
+1007|som|baxay83485@daastore.com|$2a$11$d91K/Ajc8Joiv6/xrupR3.YJZuzgWm169tDt28lUML0RPMrRk7aqe|User|True|True||0.00

@@ -1,0 +1,3 @@
+978-1|Clean Code|Robert Martin|5
+978-2|Pro Angular|Adam Freeman|0
+978-3|The Pragmatic Programmer|Andrew Hunt|3

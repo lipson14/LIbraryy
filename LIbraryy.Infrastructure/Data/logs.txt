@@ -1,0 +1,12 @@
+17.12.2026 22:03:47 - 172.16.0.2 - Admin registration refused for roxegib588@daastore.com
+17.12.2026 22:04:46 - 172.16.0.2 - User roxegib588@daastore.com registered as Admin
+17.12.2026 22:05:17 - 172.16.0.2 - User lipson verified
+17.12.2026 22:05:42 - 172.16.0.2 - User lipson logged in
+17.12.2026 22:11:52 - 172.16.0.2 - Error in main menu option 1: This username is already taken.
+17.12.2026 22:16:07 - 172.16.0.2 - Error in main menu option 3: Wrong verification code.
+17.12.2026 22:16:16 - 172.16.0.2 - Error in main menu option 2: Wrong username or password.
+17.12.2026 22:16:37 - 172.16.0.2 - User baxay83485@daastore.com registered as User
+17.12.2026 22:17:06 - 172.16.0.2 - User som verified
+17.12.2026 22:17:15 - 172.16.0.2 - User som logged in
+17.12.2026 22:18:03 - 172.16.0.2 - User lipson logged in
+18.12.2026 12:37:45 - 172.16.0.2 - User lipson logged in
